@@ -21,9 +21,25 @@
                 transform: rotate(360deg);
             }
         }
+          .ball{
+            width: 100px;
+            height: 100px;
+            background-color: red;
+            border-radius: 50%;
+            animation: bounce 1s infinite alternate;
+        }
+        @keyframes bounce{
+            0%{
+                transform: translateY(0px);
+            }
+            100%{
+                transform: translateY(250px);
+            }           
+        }
     </style>
 </head>
 <body>
     <div class="loader"></div>
+    <div class="ball"></div>
 </body>
 </html>
